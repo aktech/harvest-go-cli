@@ -14,10 +14,12 @@ Create `~/.config/harvest/.env`:
 
 ```bash
 HARVEST_TOKEN=your_token_here
-HARVEST_ACCOUNT_ID=your_account_id
+HARVEST_ACCOUNT_ID=your_account_id  # optional
 ```
 
 Get your token from: https://id.getharvest.com/developers
+
+Without `HARVEST_ACCOUNT_ID`, the CLI looks up the token's Harvest account at `id.getharvest.com`. A token with several Harvest accounts needs `HARVEST_ACCOUNT_ID` set to one of them.
 
 ## Usage
 
